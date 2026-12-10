@@ -9,6 +9,7 @@ type NavLink = { href: string; label: string };
 
 const governmentItems: NavLink[] = [
   { href: "/promises", label: "PROMISES" },
+  { href: "/money", label: "MONEY" },
   { href: "/budget", label: "BUDGET" },
   { href: "/development", label: "DEVELOPMENT" },
   { href: "/controversies", label: "CONTROVERSIES" },
