@@ -1,0 +1,148 @@
+{
+  "unit": "Rs crore",
+  "fiscalYear": "April to March",
+  "lastChecked": "2026-12-10",
+  "notes": [
+    "Borrowing here means net borrowing needed to close the gap between spending and non-debt receipts (the fiscal deficit). Gross borrowing figures in budget documents also include short-term ways-and-means advances that are repaid within the year, which would double count.",
+    "Sector figures combine revenue and capital spending for each sector and cover about 70% of total spending. The rest is mainly interest, pensions and general administration.",
+    "A null value means the figure is not published in the sources used for that year. Nothing is estimated."
+  ],
+  "sources": {
+    "prs-2026-27": {
+      "title": "PRS Legislative Research, Telangana Budget Analysis 2026-27 (PDF)",
+      "url": "https://prsindia.org/files/budget/budget_state/telangana/2026/Budget_Analysis_2026-27-TS.pdf"
+    },
+    "prs-2026-27-web": {
+      "title": "PRS Legislative Research, Telangana Budget Analysis 2026-27",
+      "url": "https://prsindia.org/budgets/states/telangana-budget-analysis-2026-27"
+    },
+    "prs-2024-25": {
+      "title": "PRS Legislative Research, Telangana Budget Analysis 2024-25",
+      "url": "https://prsindia.org/budgets/states/telangana-budget-analysis-2024-25"
+    },
+    "bib-2026-27": {
+      "title": "Government of Telangana, Budget in Brief 2026-27 (PDF)",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/05/Budget-in-Brief.pdf"
+    },
+    "cag-aag-2023-24": {
+      "title": "CAG, Telangana State Finance Accounts at a Glance 2023-24 (PDF)",
+      "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Account-at-a-Glance-067ecf90f204ed8-57854159.pdf"
+    }
+  },
+  "years": [
+    {
+      "year": "2022-23",
+      "latestStage": "actual",
+      "latest": {
+        "receipts": { "ownTax": 106949, "ownNonTax": 19554, "centralTaxShare": 19668, "centralGrants": 13179, "otherReceipts": 629, "borrowing": 32557 },
+        "spending": { "revenue": 153407, "capitalOutlay": 17881, "loansGiven": 21248, "other": 0 },
+        "ownTaxBreakdown": { "gst": 36248, "salesTaxVat": 29604, "excise": 18470, "stampsRegistration": 14228, "vehicles": 6737, "electricity": 886, "landRevenue": 0 },
+        "sectors": { "welfare": 11783, "education": 17728, "agriculture": 18825, "socialWelfare": 14837, "energy": 17679, "health": 8330, "irrigation": 8581, "urban": 4285, "transport": 3061, "police": 8427 },
+        "interest": 21821,
+        "pension": 15816,
+        "debtOutstanding": null
+      },
+      "budget": {
+        "receipts": { "ownTax": 108212, "ownNonTax": 25422, "centralTaxShare": 18394, "centralGrants": 41002, "otherReceipts": 60, "borrowing": 52167 },
+        "spending": { "revenue": 189275, "capitalOutlay": 29728, "loansGiven": 26253, "other": 0 },
+        "ownTaxBreakdown": { "gst": 36203, "salesTaxVat": 33000, "excise": 17500, "stampsRegistration": 15600, "vehicles": 4953, "electricity": 32, "landRevenue": 7 },
+        "sectors": { "welfare": 31427, "education": 16043, "agriculture": 27228, "socialWelfare": 18602, "energy": 10625, "health": 10954, "irrigation": 9444, "urban": 6672, "transport": 8016, "police": 8764 }
+      },
+      "sourceRefs": [
+        { "source": "prs-2024-25", "where": "Tables 1, 2, 3, 4, 5, 6 (2022-23 Actuals) and Tables 7, 8, 9 (2022-23 BE vs Actuals)" }
+      ]
+    },
+    {
+      "year": "2023-24",
+      "latestStage": "actual",
+      "latest": {
+        "receipts": { "ownTax": 111798, "ownNonTax": 23820, "centralTaxShare": 23742, "centralGrants": 9934, "otherReceipts": 36, "borrowing": 49978 },
+        "spending": { "revenue": 168514, "capitalOutlay": 43918, "loansGiven": 6861, "other": 14 },
+        "ownTaxBreakdown": null,
+        "sectors": null,
+        "interest": 24347,
+        "pension": 16842,
+        "debtOutstanding": 398655
+      },
+      "budget": {
+        "receipts": { "ownTax": 131029, "ownNonTax": 22808, "centralTaxShare": 21471, "centralGrants": 41259, "otherReceipts": 22888, "borrowing": 38235 },
+        "spending": { "revenue": 211685, "capitalOutlay": 37525, "loansGiven": 28480, "other": 0 },
+        "ownTaxBreakdown": { "gst": 44000, "salesTaxVat": 39500, "excise": 19885, "stampsRegistration": 18500, "vehicles": 7512, "electricity": 751, "landRevenue": 12 },
+        "sectors": { "welfare": 33075, "education": 18955, "agriculture": 29164, "socialWelfare": 19416, "energy": 12125, "health": 12378, "irrigation": 11169, "urban": 6999, "transport": 10060, "police": 9023 }
+      },
+      "sourceRefs": [
+        { "source": "bib-2026-27", "where": "Table 4, p. 9 (receipts, Accounts 2023-24); Table 6, p. 11 (debt outstanding)" },
+        { "source": "cag-aag-2023-24", "where": "Table 1.3.2, p. 5 (spending, deficit, other receipts); p. 27 (interest, pensions)" },
+        { "source": "prs-2024-25", "where": "Tables 1, 2, 4, 5, 6 (2023-24 BE)" }
+      ]
+    },
+    {
+      "year": "2024-25",
+      "latestStage": "actual",
+      "latest": {
+        "receipts": { "ownTax": 109233, "ownNonTax": 23608, "centralTaxShare": 27050, "centralGrants": 7913, "otherReceipts": 1525, "borrowing": 48922 },
+        "spending": { "revenue": 177224, "capitalOutlay": 36072, "loansGiven": 4855, "other": 100 },
+        "ownTaxBreakdown": { "gst": 42443, "salesTaxVat": 31816, "excise": 18604, "stampsRegistration": 8473, "vehicles": 6992, "electricity": 15, "landRevenue": 1 },
+        "sectors": { "welfare": 7421, "education": 21595, "agriculture": 31056, "socialWelfare": 14885, "energy": 16554, "health": 10002, "irrigation": 23493, "urban": 4719, "transport": 5939, "police": 9918 },
+        "interest": 27803,
+        "pension": 16950,
+        "debtOutstanding": 447493
+      },
+      "budget": {
+        "receipts": { "ownTax": 138181, "ownNonTax": 35208, "centralTaxShare": 26216, "centralGrants": 21636, "otherReceipts": 3560, "borrowing": 49255 },
+        "spending": { "revenue": 220945, "capitalOutlay": 33487, "loansGiven": 19626, "other": 0 },
+        "ownTaxBreakdown": { "gst": 50763, "salesTaxVat": 33449, "excise": 25618, "stampsRegistration": 18229, "vehicles": 8478, "electricity": 716, "landRevenue": 11 },
+        "sectors": { "welfare": 23026, "education": 21801, "agriculture": 51463, "socialWelfare": 22085, "energy": 16254, "health": 11800, "irrigation": 12408, "urban": 10670, "transport": 8911, "police": 8972 }
+      },
+      "sourceRefs": [
+        { "source": "prs-2026-27", "where": "Tables 1, 2, 3, 4, 6, 7, p. 2-4 (2024-25 Actuals); Annexure 3, Tables 12, 13, 14, p. 9 (2024-25 BE vs Actuals)" },
+        { "source": "bib-2026-27", "where": "Table 6, p. 11 (debt outstanding)" }
+      ]
+    },
+    {
+      "year": "2025-26",
+      "latestStage": "revised",
+      "latest": {
+        "receipts": { "ownTax": 134020, "ownNonTax": 29319, "centralTaxShare": 29471, "centralGrants": 11161, "otherReceipts": 1107, "borrowing": 56133 },
+        "spending": { "revenue": 203380, "capitalOutlay": 36481, "loansGiven": 21351, "other": 0 },
+        "ownTaxBreakdown": { "gst": 50000, "salesTaxVat": 35464, "excise": 23623, "stampsRegistration": 16087, "vehicles": 7535, "electricity": 376, "landRevenue": 11 },
+        "sectors": { "welfare": 26870, "education": 23526, "agriculture": 25797, "socialWelfare": 22419, "energy": 16821, "health": 12431, "irrigation": 13478, "urban": 10508, "transport": 9364, "police": 9589 },
+        "interest": 19369,
+        "pension": 13110,
+        "debtOutstanding": 503905
+      },
+      "budget": {
+        "receipts": { "ownTax": 145420, "ownNonTax": 31619, "centralTaxShare": 29900, "centralGrants": 22783, "otherReceipts": 1107, "borrowing": 54010 },
+        "spending": { "revenue": 226982, "capitalOutlay": 36504, "loansGiven": 21351, "other": 0 },
+        "ownTaxBreakdown": { "gst": 51000, "salesTaxVat": 37464, "excise": 27623, "stampsRegistration": 19087, "vehicles": 8535, "electricity": 776, "landRevenue": 11 },
+        "sectors": { "welfare": 32743, "education": 23729, "agriculture": 26684, "socialWelfare": 23158, "energy": 19617, "health": 12742, "irrigation": 13478, "urban": 12731, "transport": 9376, "police": 9641 }
+      },
+      "sourceRefs": [
+        { "source": "prs-2026-27", "where": "Tables 1, 2, 3, 4, 6, 7, p. 2-4 (2025-26 BE and RE)" },
+        { "source": "bib-2026-27", "where": "Table 6, p. 11 (debt outstanding, RE)" }
+      ]
+    },
+    {
+      "year": "2026-27",
+      "latestStage": "budget",
+      "latest": {
+        "receipts": { "ownTax": 148186, "ownNonTax": 35730, "centralTaxShare": 33182, "centralGrants": 24166, "otherReceipts": 1487, "borrowing": 58459 },
+        "spending": { "revenue": 234406, "capitalOutlay": 47267, "loansGiven": 19536, "other": 0 },
+        "ownTaxBreakdown": { "gst": 52490, "salesTaxVat": 38106, "excise": 27668, "stampsRegistration": 19541, "vehicles": 8814, "electricity": 486, "landRevenue": 11 },
+        "sectors": { "welfare": 34883, "education": 27663, "agriculture": 25686, "socialWelfare": 24428, "energy": 20573, "health": 13997, "irrigation": 13717, "urban": 13221, "transport": 11430, "police": 11353 },
+        "interest": 21304,
+        "pension": 14737,
+        "debtOutstanding": 562363
+      },
+      "budget": null,
+      "sourceRefs": [
+        { "source": "prs-2026-27", "where": "Tables 1, 2, 3, 4, 6, 7, p. 2-4 (2026-27 BE)" },
+        { "source": "bib-2026-27", "where": "Table 6, p. 11 (debt outstanding, BE)" }
+      ]
+    }
+  ],
+  "offBudget": {
+    "guaranteesOutstanding": { "amount": 241743, "asOf": "2026-02-28", "source": "prs-2026-27-web" },
+    "directCentralTransfers": { "amount": 9757, "year": "2023-24", "source": "cag-aag-2023-24", "where": "p. 4" }
+  }
+}
